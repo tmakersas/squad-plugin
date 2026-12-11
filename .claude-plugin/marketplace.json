@@ -1,0 +1,19 @@
+{
+  "name": "squad",
+  "owner": {
+    "name": "Squad",
+    "email": "support@squad.so"
+  },
+  "metadata": {
+    "description": "The Squad plugin for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "squad",
+      "source": "./",
+      "description": "Work with your Squad of AI teammates from your coding agent through Squad's hosted MCP server: see what is waiting on you, message a teammate or the whole squad, create and follow tasks, answer their questions, and read or change dashboard settings. Sign in with your Squad account on first connect.",
+      "category": "productivity",
+      "homepage": "https://squad.so"
+    }
+  ]
+}

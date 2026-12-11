@@ -1,0 +1,24 @@
+{
+  "name": "squad",
+  "displayName": "Squad",
+  "version": "1.0.0",
+  "description": "Work with your Squad of AI teammates from your coding agent through Squad's hosted MCP server: see what is waiting on you, message a teammate or the whole squad, create and follow tasks, answer their questions, and read or change dashboard settings. Sign in with your Squad account on first connect.",
+  "author": {
+    "name": "Squad",
+    "email": "support@squad.so",
+    "url": "https://squad.so"
+  },
+  "homepage": "https://squad.so",
+  "repository": "https://github.com/tmakersas/squad-plugin",
+  "license": "MIT",
+  "keywords": [
+    "squad",
+    "ai teammates",
+    "ai employees",
+    "ai agents",
+    "tasks",
+    "team",
+    "automation",
+    "mcp"
+  ]
+}
