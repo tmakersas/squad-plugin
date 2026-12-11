@@ -1,0 +1,46 @@
+{
+  "name": "squad",
+  "version": "1.0.0",
+  "description": "Work with your Squad of AI teammates from your coding agent through Squad's hosted MCP server: see what is waiting on you, message a teammate or the whole squad, create and follow tasks, answer their questions, and read or change dashboard settings. Sign in with your Squad account on first connect.",
+  "author": {
+    "name": "Squad",
+    "email": "support@squad.so",
+    "url": "https://squad.so"
+  },
+  "homepage": "https://squad.so",
+  "repository": "https://github.com/tmakersas/squad-plugin",
+  "license": "MIT",
+  "keywords": [
+    "squad",
+    "ai teammates",
+    "ai employees",
+    "ai agents",
+    "tasks",
+    "team",
+    "automation",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Squad",
+    "shortDescription": "Work with your AI teammates",
+    "developerName": "Squad",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "What is waiting on me in Squad today?",
+      "Ask my research teammate for a summary of this week's competitor news.",
+      "Create a task for the squad to draft next week's newsletter and tell me when it is ready."
+    ],
+    "websiteURL": "https://squad.so",
+    "longDescription": "Squad gives Codex your team of AI teammates through the hosted Squad MCP server. See what is waiting on you, message one teammate or the whole squad, create, follow and comment on tasks, answer a teammate's question, read conversations, and read or change dashboard settings such as routines and integrations.\n\nSign in with your Squad account through OAuth. Every call runs with exactly your access and is marked as sent through your agent.",
+    "privacyPolicyURL": "https://squad.so/privacy",
+    "termsOfServiceURL": "https://squad.so/terms",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}
