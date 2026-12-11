@@ -1,0 +1,11 @@
+{
+  "name": "squad",
+  "version": "1.0.0",
+  "description": "Work with your Squad of AI teammates: see what waits on you, message them, hand off and follow tasks.",
+  "contextFileName": "skills/squad/SKILL.md",
+  "mcpServers": {
+    "squad": {
+      "httpUrl": "https://squad.so/mcp"
+    }
+  }
+}
